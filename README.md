@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="FishingGame3D_V2/Assets/GolemKin/Fishing/Demo/Texture/TimeToFish_Logo.png" alt="TimeToFish Logo" width="280" />
 </p>
 
