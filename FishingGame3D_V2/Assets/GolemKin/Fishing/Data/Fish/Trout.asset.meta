@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f4e33b9a1a94e7a4bb7d6360b46ff3f3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301133
+  packageName: Simple Fishing | Fishing Minigame and System Framework
+  packageVersion: 1.0
+  assetPath: Assets/GolemKin/Fishing/Data/Fish/Trout.asset
+  uploadId: 708078

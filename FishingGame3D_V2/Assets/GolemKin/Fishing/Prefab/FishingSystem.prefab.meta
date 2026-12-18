@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d5d6146a35e24a44eb0e124ae1d4a227
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301133
+  packageName: Simple Fishing | Fishing Minigame and System Framework
+  packageVersion: 1.0
+  assetPath: Assets/GolemKin/Fishing/Prefab/FishingSystem.prefab
+  uploadId: 708078

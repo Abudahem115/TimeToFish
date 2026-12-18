@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 267ceb12a43178a47984c7d5321c25d2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301133
+  packageName: Simple Fishing | Fishing Minigame and System Framework
+  packageVersion: 1.0
+  assetPath: Assets/GolemKin/Fishing/Demo/Material/Fish.mat
+  uploadId: 708078

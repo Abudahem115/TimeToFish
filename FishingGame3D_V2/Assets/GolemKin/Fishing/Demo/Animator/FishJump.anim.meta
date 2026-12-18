@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d65148ee67f67994896b28275e66eee2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301133
+  packageName: Simple Fishing | Fishing Minigame and System Framework
+  packageVersion: 1.0
+  assetPath: Assets/GolemKin/Fishing/Demo/Animator/FishJump.anim
+  uploadId: 708078

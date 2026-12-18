@@ -1,0 +1,28 @@
+fileFormatVersion: 2
+guid: 88f10b6090c57a24dbe3b5db28a0ed42
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Poppins
+  fallbackFontReferences: []
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301133
+  packageName: Simple Fishing | Fishing Minigame and System Framework
+  packageVersion: 1.0
+  assetPath: Assets/GolemKin/Fishing/Demo/Font/Poppins-Regular.ttf
+  uploadId: 708078

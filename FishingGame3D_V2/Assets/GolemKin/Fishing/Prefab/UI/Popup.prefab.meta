@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 25517cb3661b24444b68ae522d8c7227
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301133
+  packageName: Simple Fishing | Fishing Minigame and System Framework
+  packageVersion: 1.0
+  assetPath: Assets/GolemKin/Fishing/Prefab/UI/Popup.prefab
+  uploadId: 708078

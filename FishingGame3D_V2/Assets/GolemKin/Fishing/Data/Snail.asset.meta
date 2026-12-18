@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0a44ab5761e78204d8486b269a8d0bd1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301133
+  packageName: Simple Fishing | Fishing Minigame and System Framework
+  packageVersion: 1.0
+  assetPath: Assets/GolemKin/Fishing/Data/Snail.asset
+  uploadId: 708078
